@@ -3,7 +3,7 @@ Welcome to the HTML5-MOTAS wiki!
 This is where I'll be charting my progress and posting updates on the project.
 
 ## 05 July 2020
-- I have gotten lv2 working!
+- I have gotten lv2 working! https://youtu.be/REcKwCJa_Wg
 - Graphical menu is now working! You can even use the pin on the disk box now!
 
 ## 04 July 2020
