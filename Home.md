@@ -2,6 +2,10 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 05 July 2020
+- I have gotten lv2 working!
+- Graphical menu is now working! You can even use the pin on the disk box now!
+
 ## 04 July 2020
 ### Level 1:
 - It seems I have a rough port of mystery1.swf! https://youtu.be/75NyVnrxaTY
