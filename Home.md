@@ -2,6 +2,9 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 29 July 2020
+- Oops! I let time get away from me... Busy with other stuff. Just completed the language loader for different locales.
+
 ## 07 July 2020
 - I've obtained all the game's SWFs via Reddit. Now I don't have to go hunt them down!
 
