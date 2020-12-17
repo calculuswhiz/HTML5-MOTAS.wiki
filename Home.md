@@ -2,6 +2,9 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 17 December 2020
+- Ugh. Finally found a free moment to work on this again. Time to buy an Adobe license. Let's see if I remember anything!
+
 ## 29 July 2020
 - Oops! I let time get away from me... Busy with other stuff. Just completed the language loader for different locales.
 
