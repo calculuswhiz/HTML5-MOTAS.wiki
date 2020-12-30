@@ -2,6 +2,19 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 29 December 2020
+Hi, yes, I am still working on this. Progress is slow. Flash conversion is not an easy task:
+- I basically had to start all over with the FLA files because the original game was English-only. Yes, this is a big deal because instead of being hard-coded into the file, I had to figure out how to load translation files into the game. This isn't trivial in the browser due to CORS restrictions. I got this figured out using a localhost webserver.
+- I wanted to re-write the inventory system too. Loading 8 different resource-intensive html pages into `iframes` is just too slow.
+- Since it's been a while since I logged into Windows, I keep getting interrupted by updates.
+- There are also references to text variables not found in the locale files (those are all named mytxt<number>). I have to figure out what maps to what now, so that's annoying.
+- The SWFs are still ActionScript 2. AS2 is total garbage.
+- I program for a living also, so I'm usually burned out when I get home. On the side, I also have carpentry/lutherie/music projects I want to get done. Now that things have slowed down a bit for Christmas/New Years, I finally have time to work on this.
+
+At any rate, I seem to have re-coded mystery1 again. Now I have to figure out the new inventory system. Shouldn't be too bad, I figure. My primary motivator is that this dumb Adobe license is costing me 30+ bucks a month. Oh, and Animate *requires* Creative Cloud to be installed. Waste of space, let me tell ya. 
+
+Anyway, enough ranting. Should be able to make decent progress again in the coming days.
+
 ## 17 December 2020
 - Ugh. Finally found a free moment to work on this again. Time to buy an Adobe license. Let's see if I remember anything!
 
