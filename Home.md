@@ -2,6 +2,9 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 30 December 2020
+Ok, interesting discovery made. Turns out `call(_root.textlocked)` (and other similar references to texts) actually refers to a frame label in `mysteryoftimeandspace.fla`. Then the script maps it to a section in the `general_<language>.txt` file. What this means is that I won't have to guess intentions (as much) anymore! Yay!
+
 ## 29 December 2020
 Hi, yes, I am still working on this. Progress is slow. Flash conversion is not an easy task:
 - I basically had to start all over with the FLA files because the original game was English-only. Yes, this is a big deal because instead of being hard-coded into the file, I had to figure out how to load translation files into the game. This isn't trivial in the browser due to CORS restrictions. I got this figured out using a localhost webserver.
