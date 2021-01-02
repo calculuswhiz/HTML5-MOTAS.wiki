@@ -16,3 +16,4 @@ if (this._sentinel_ === undefined)
 - If something is undefined that's supposed to be defined, try `setTimeout(function(){/*code here*/}, 0)`. This is a useful hack in other applications too, like crappy JS Widget libraries (looking at you, jqWidgets).
 - If something isn't animating right, you may have a Color Transform on. (Those don't tween, btw.) Animate Canvas doesn't like that at all! Only alpha works. Color transforming only works on Shape Tweens, and non-animated objects.
 - Canvas rending is slower than flash. Optimize shapes and cache complex drawings when possible.
+- `exportRoot` is the main movie clip.
