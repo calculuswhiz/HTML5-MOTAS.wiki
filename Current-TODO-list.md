@@ -1,0 +1,7 @@
+- MIDI Loader/player
+- Levels 2-20
+- Everything else (menus, intros, etc)
+- Chat system (What do I even do with this? IRC? Make a Discord?)
+- Cursor system
+- Click counter
+- Progress saving
