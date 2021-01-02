@@ -2,6 +2,13 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 01 January 2020
+Happy New Year! (Or Happy Holidays if you don't celebrate Gregorian new years.) 
+
+I got the new efficient inventory working with the re-done level 1! I'm a little too busy coding this to make a new demo. I'll try to make one once I'm back on level 3. Also, Firefox is now telling me that I shouldn't be making synchronous AJAX calls anymore, so that'll be fun...
+
+I'll go ahead and release the library code I'm using just in case something happens.
+
 ## 30 December 2020
 Ok, interesting discovery made. Turns out `call(_root.textlocked)` (and other similar references to texts) actually refers to a frame label in `mysteryoftimeandspace.fla`. Then the script maps it to a section in the `general_<language>.txt` file. What this means is that I won't have to guess intentions (as much) anymore! Yay!
 
