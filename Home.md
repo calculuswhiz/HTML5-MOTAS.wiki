@@ -9,6 +9,8 @@ I got the new efficient inventory working with the re-done level 1! I'm a little
 
 I'll go ahead and release the library code I'm using just in case something happens.
 
+PS- I have become aware of the [Ruffle](https://github.com/ruffle-rs/ruffle) project. It looks super cool, but browsing around on Homestarrunner.com it still appears to be a bit glitchy. I hope it takes off someday, but right now, I don't think I'll be using it.
+
 ## 30 December 2020
 Ok, interesting discovery made. Turns out `call(_root.textlocked)` (and other similar references to texts) actually refers to a frame label in `mysteryoftimeandspace.fla`. Then the script maps it to a section in the `general_<language>.txt` file. What this means is that I won't have to guess intentions (as much) anymore! Yay!
 
