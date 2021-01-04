@@ -2,6 +2,11 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 03 January 2020
+I worked out some kinks with the new inventory system, and I'm done with the new level 2. Began working on level 3.
+
+No, I've not uploaded any of the re-done levels yet. I'll do that when I've caught up to where I was before. (Make a demo maybe?)
+
 ## 01 January 2020
 Happy New Year! (Or Happy Holidays if you don't celebrate Gregorian new years.) 
 
