@@ -2,6 +2,12 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+## 04 January 2020
+- Made significant progress on level 3.
+- Since repeated AS2 translation is tedious, I decided to make a transpiler for it. A bit of a WIP, but hopefully, this should make my future work more efficient.
+- Made some custom preloader animations. A preloader is needed because the game relies on the inventory being ready.
+- I'm really hoping Jan's coding and flash skills improved over the next few levels as reading the old code and guessing intentions without any comments to read is really quite a bear. (Sorry, Jan. Still love the game!) There are just so much code repetition and odd design choices all over the place.
+
 ## 03 January 2020
 I worked out some kinks with the new inventory system, and I'm done with the new level 2. Began working on level 3.
 
