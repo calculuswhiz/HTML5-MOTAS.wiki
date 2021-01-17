@@ -2,6 +2,14 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
+Any demos will be hosted here on the [github page](https://calculuswhiz.github.io/HTML5-MOTAS/).
+
+## 16 January 2020
+- I suspect a lot of the game's variables and symbols were borked by the decompiler. Also, using Strings where Booleans or Numbers should have gone is just such an antipattern, so I've decided to just re-code the game logic myself. I'm working on the diskbox trap logic then the floor puzzle next. Level 3 is much more complex than the two preceding ones...
+- Mild setback with losing some progress as I overwrote some initialization scripts on accident. (The Animate action editor makes it very easy to do that.) I'm just about caught back up though. Luckily, I'd published the original scripts before, so there was at least a non-zero checkpoint to return to. Still, very frustrating. Adobe doesn't seem to be interested in improving the UI/UX for the action editor, so I'll just have to keep a spare Sublime Text tab open and use it as a copy buffer. Seriously, the editor has not noticeably improved in any way for the past 5 years at least. I can't believe this dumb thing costs as much as it does.
+- Sorry about not updating. Once again, work has picked up a bit. Silver lining here is this stupid Adobe license is costing me 30 bucks a month, so I'm more motivated to get my money's worth from this.
+- I have published a GH page (link above). If all goes right, any demos will be hosted there. Nothing important is on there for now, though.
+
 ## 04 January 2020
 - Made significant progress on level 3.
 - Since repeated AS2 translation is tedious, I decided to make a transpiler for it. A bit of a WIP, but hopefully, this should make my future work more efficient.
