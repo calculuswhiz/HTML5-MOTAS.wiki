@@ -43,7 +43,7 @@ else if(name_10 eq "two")
 }
 ```
 After translation and refactoring, this becomes:
-```
+```js
 if (exportRoot.floorSln.every(
 	(tileState, i) => exportRoot['floor' + (i + 1)].pos === tileState
 ))
