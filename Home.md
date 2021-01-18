@@ -4,6 +4,57 @@ This is where I'll be charting my progress and posting updates on the project.
 
 Any demos will be hosted here on the [github page](https://calculuswhiz.github.io/HTML5-MOTAS/).
 
+## 17 January 2020
+- Floor logic recoded. To give some context to what I have to deal with, the floor actions were decompiled as:
+```js
+if(name_3 eq "1")
+{
+	stop();
+}
+else if(name_3 eq "2")
+{
+	stop();
+}
+else if(name_10 eq "two")
+{
+	if(name_11 eq "three")
+	{
+		if(name_12 eq "three")
+		{
+			if(name_13 eq "two")
+			{
+				if(name_14 eq "four")
+				{
+					if(name_15 eq "one")
+					{
+						if(name_16 eq "one")
+						{
+							if(name_17 eq "four")
+							{
+								gotoAndStop("newroute");
+								play();
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+```
+After translation and refactoring, this becomes:
+```
+if (exportRoot.floorSln.every(
+	(tileState, i) => exportRoot['floor' + (i + 1)].pos === tileState
+))
+{
+	this.gotoAndPlay('newRoute');
+}
+else
+	this.stop();
+```
+Gotta love ES6. Will begin testing this next.
+
 ## 16 January 2020
 - I suspect a lot of the game's variables and symbols were borked by the decompiler. Also, using Strings where Booleans or Numbers should have gone is just such an antipattern, so I've decided to just re-code the game logic myself. I'm working on the diskbox trap logic then the floor puzzle next. Level 3 is much more complex than the two preceding ones...
 - Mild setback with losing some progress as I overwrote some initialization scripts on accident. (The Animate action editor makes it very easy to do that.) I'm just about caught back up though. Luckily, I'd published the original scripts before, so there was at least a non-zero checkpoint to return to. Still, very frustrating. Adobe doesn't seem to be interested in improving the UI/UX for the action editor, so I'll just have to keep a spare Sublime Text tab open and use it as a copy buffer. Seriously, the editor has not noticeably improved in any way for the past 5 years at least. I can't believe this dumb thing costs as much as it does.
