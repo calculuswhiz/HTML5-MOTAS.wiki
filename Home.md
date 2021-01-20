@@ -4,6 +4,11 @@ This is where I'll be charting my progress and posting updates on the project.
 
 Any demos will be hosted here on the [github page](https://calculuswhiz.github.io/HTML5-MOTAS/).
 
+## 19 January 2020
+- Floor logic works, and the rat puzzle works!
+- Also, the JPEXS decompiler just got an update that seems to fix the issue with the variables getting dropped!
+- Last touch is that I have to get the rat to rotate and "talk". Once that's done, I'm off to work on the demo page.
+
 ## 17 January 2020
 - Floor logic recoded. To give some context to what I have to deal with, the floor actions were decompiled as:
 ```js
