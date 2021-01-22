@@ -7,7 +7,7 @@ Any demos will be hosted here on the [github page](https://calculuswhiz.github.i
 ## 21 January 2021
 - The rat is apparently saying "yes" and "no" when it moves. Cool. Anyway, I got it working.
   - Fun AS2 fact: Dynamic Text box values used to be bound to variables. Nowadays, you give the textbox an instance name and set the `text` property.
-- Next, I plan to stop being lazy and clone the repo locally in order to manage it, so the actual repo should get an update soon! Yay!
+- <s>Next, I plan to stop being lazy and clone the repo locally in order to manage it, so the actual repo should get an update soon! Yay!</s> Never mind, that was easy.
 
 ## 19 January 2021
 - Floor logic works, and the rat puzzle works!
