@@ -4,6 +4,9 @@ This is where I'll be charting my progress and posting updates on the project.
 
 Any demos will be hosted here on the [github page](https://calculuswhiz.github.io/HTML5-MOTAS/).
 
+## 27 January 2021
+Well, the repo has working code now. I've added some OGG renders of the midi tracks for future use. Also, I've added some "remastered" files using a custom soundfont using MuseScore3. It's noticeably missing a few things, though. Maybe I'll get back to it sometime.
+
 ## 21 January 2021
 - The rat is apparently saying "yes" and "no" when it moves. Cool. Anyway, I got it working.
   - Fun AS2 fact: Dynamic Text box values used to be bound to variables. Nowadays, you give the textbox an instance name and set the `text` property.
