@@ -2,7 +2,10 @@ Welcome to the HTML5-MOTAS wiki!
 
 This is where I'll be charting my progress and posting updates on the project.
 
-Any demos will be hosted here on the [github page](https://calculuswhiz.github.io/HTML5-MOTAS/).
+Any demos will be hosted here on the [github page](https://calculuswhiz.github.io/HTML5-MOTAS/Exported/MOTASMain.html).
+
+## 06 February 2021
+I did it! The playable demo is now live! See link at top of page to get to the demo. The music player should also work as well as a level selector.
 
 ## 27 January 2021
 Well, the repo has working code now. I've added some OGG renders of the midi tracks for future use. Also, I've added some "remastered" files using a custom soundfont using MuseScore3. It's noticeably missing a few things, though. Maybe I'll get back to it sometime.
