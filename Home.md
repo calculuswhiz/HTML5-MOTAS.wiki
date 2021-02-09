@@ -4,6 +4,27 @@ This is where I'll be charting my progress and posting updates on the project.
 
 Any demos will be hosted here on the [github page](https://calculuswhiz.github.io/HTML5-MOTAS/Exported/MOTASMain.html).
 
+BTW, I am using [JPEXS Decompiler](https://github.com/jindrapetrik/jpexs-decompiler), which has been the best Flash Decompiler out there for a long while now. Despite the fact that it's built on Java, it's still pretty fun to use. I got a lot of utility out of it back in the day. I remember using it with Scanmem to build an aim assist for a horribly unbalanced tanks game, much to the chagrin of the other players. And of course, there were the high scores on game sites. Good times.
+
+## 08 February 2021
+Started working on level 4. It looks like the new version of the decompiler hasn't given us any whammies so far. Did run into this interesting gem (paraphrased):
+
+```js
+if (clip.visible ne 0)
+{
+  // ...
+}
+```
+If you didn't know, visibility eventually became a boolean (`true`/`false`) in AS3 and carried over into EaselJS, so this is just:
+```js
+if (clip.visible)
+{
+  // ...
+}
+```
+
+I guess maybe the decompiler isn't very good at optimizing when it decompiles. This also happens in nested if statements that can be combined quite frequently. Oh, well. Maybe next version.
+
 ## 06 February 2021
 I did it! The playable demo is now live! See link at top of page to get to the demo. The music player should also work as well as a level selector.
 
