@@ -35,6 +35,7 @@ Lint.jsfl
 	if (!FLfile.write(tempDirURI + '/' + srcFile, source))
 		throw new Error('Could not write source file');
 
+	// Run and display
 	FLfile.remove(tempDirURI + '/' + outFileName);
 
 	var esLint = 'npx eslint ' + 
@@ -46,16 +47,16 @@ Lint.jsfl
 		'--parser-options=ecmaVersion:6'
 	].join(' ');
 
-	// Run and display
 	var command = 
 	[
 		'cd /D "' + tempDirPath + '"',
 		esLint
 	].join(' & ');
+	
 	FLfile.runCommandLine(command);
 
 	var lintResults = FLfile.read(tempDirURI + '/' + outFileName);
 	fl.trace(command);
-	fl.outputPanel.trace(lintResults || 'No problems found.');
+	fl.outputPanel.trace(lintResults || 'eslint reported no problems');
 })();
 ```
