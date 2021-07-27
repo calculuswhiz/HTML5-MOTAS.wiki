@@ -6,6 +6,9 @@ Any demos will be hosted here on the [github page](https://calculuswhiz.github.i
 
 BTW, I am using [JPEXS Decompiler](https://github.com/jindrapetrik/jpexs-decompiler), which has been the best Flash Decompiler out there for a long while now. Despite the fact that it's built on Java, it's still pretty fun to use. I got a lot of utility out of it back in the day. I remember using it with Scanmem to build an aim assist for a horribly unbalanced tanks game, much to the chagrin of the other players. And of course, there were the high scores on game sites. Good times.
 
+## 27 July 2021
+Finished level 6.
+
 ## 25 July 2021
 Finished level 5.
 
